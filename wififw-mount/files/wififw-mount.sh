@@ -917,6 +917,13 @@ mount_wifi_fw_echo()
             caldata_symlink_creation_overlay "$board_name" "2" "9625"
             caldata_symlink_creation_overlay "$board_name" "3" "9625"
         ;;
+        *echo-qmp5-v7)
+            do_load_ipq4019_board_bin
+            setup_echo_overlay 9625
+            setup_echo_overlay 9589
+            caldata_symlink_creation_overlay "$board_name" "1" "9625"
+            caldata_symlink_creation_overlay "$board_name" "2" "9589"
+        ;;
         *)
             echo "\nInvalid Target"
         ;;
