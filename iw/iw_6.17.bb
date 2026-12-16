@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=878618a5c4af25e9b93ef0be1a93f774"
 
 DEPENDS = "libnl"
 
-SRC_URI = "https://mirrors.edge.kernel.org/pub/software/network/iw/iw-${PV}.tar.xz \
+SRC_URI = "https://www.kernel.org/pub/software/network/iw/iw-${PV}.tar.xz \
 		file://010-Revert-iw-allow-specifying-CFLAGS-LIBS-externally.patch \
 		file://130-survey-bss-rx-time.patch \
 		file://200-reduce_size.patch \
